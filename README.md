@@ -27,3 +27,9 @@ cd frontend
 npm install
 npm run dev
 ```
+
+## Security Notes
+
+- Do not commit real credentials to git.
+- Keep real values in environment variables or local-only config files.
+- Use `backend/IndoorFarmingBackend/appsettings.json.example` as the template for local setup.
